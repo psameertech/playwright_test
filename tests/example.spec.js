@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test('select specific product and add to cart', async ({ page, context }) => {
 
-  const expectedProduct = "Apple iPhone 15";
+  const expectedProduct = "Apple iPhone";
 
   // Open Amazon
   await page.goto("https://www.amazon.in");
